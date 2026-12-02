@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>沐猫源 · 在线地址</title>
+<title>沐猫源 · 订阅入口</title>
 <style>
   body{margin:0;padding:32px 20px;background:#11140e;color:#e1e4d9;
        font:15px/1.7 -apple-system,"Segoe UI","Noto Sans SC",sans-serif}
@@ -15,39 +15,34 @@
   li{padding:10px 12px;margin:6px 0;background:#1a1c18;border:1px solid #2d4f1c;border-radius:8px}
   li b{display:block;font-size:12px;color:#8d9286;font-weight:500;margin-bottom:2px}
   code{color:#c7c7c0;font-size:13px}
+  .hi{border-color:#aad291}
   .warn{margin-top:28px;padding:12px;border-left:2px solid #666014;color:#8d9286;font-size:13px}
 </style>
 <main>
-  <h1>沐猫源</h1>
-  <p class="sub">index.js 13.0 MB · index.config.js 8.2 KB · md5 已逐个镜像实测一致</p>
+  <h1>沐猫源 · 订阅入口</h1>
+  <p class="sub">填 <code>index.js.md5</code>（32 字节），别填 13 MB 的 index.js</p>
 
-  <h2>加速地址（推荐，国内直连）</h2>
+  <h2>主入口（粘这个）</h2>
   <ul>
-    <li><b>jsDelivr · Fastly CDN</b>
-      <a href="https://fastly.jsdelivr.net/gh/shawun2026/mumao-source@main/index.js">https://fastly.jsdelivr.net/gh/shawun2026/mumao-source@main/index.js</a></li>
-    <li><b>jsDelivr · Gcore CDN</b>
-      <a href="https://gcore.jsdelivr.net/gh/shawun2026/mumao-source@main/index.js">https://gcore.jsdelivr.net/gh/shawun2026/mumao-source@main/index.js</a></li>
-    <li><b>ghfast.top</b>
-      <a href="https://ghfast.top/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js">https://ghfast.top/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js</a></li>
-    <li><b>gh-proxy.com</b>
-      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js">https://gh-proxy.com/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js</a></li>
+    <li class="hi"><b>ghfast.top</b>
+      <a href="https://ghfast.top/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js.md5">https://ghfast.top/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js.md5</a></li>
+    <li class="hi"><b>gh-proxy.com</b>
+      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js.md5">https://gh-proxy.com/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js.md5</a></li>
+    <li class="hi"><b>raw 直连</b>
+      <a href="https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js.md5">https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js.md5</a></li>
+  </ul>
+  <p class="sub">内容是 <code>9e769b51e103b3329b9ac9226f79a852</code>。App 拿到 md5 后自己走 spider 通道拉 index.js，不走「配置解析」那条路，所以不会撞体积上限。</p>
+
+  <h2>配置文件（8 KB，可直连）</h2>
+  <ul>
+    <li><a href="https://fastly.jsdelivr.net/gh/shawun2026/mumao-source@main/index.config.js">jsDelivr · index.config.js</a></li>
+    <li><a href="https://ghfast.top/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.config.js">ghfast · index.config.js</a></li>
   </ul>
 
-  <h2>配置文件的加速地址</h2>
+  <h2>大文件（App 自动拉，别手动填）</h2>
   <ul>
-    <li><b>jsDelivr</b>
-      <a href="https://fastly.jsdelivr.net/gh/shawun2026/mumao-source@main/index.config.js">https://fastly.jsdelivr.net/gh/shawun2026/mumao-source@main/index.config.js</a></li>
-    <li><b>ghfast.top</b>
-      <a href="https://ghfast.top/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.config.js">https://ghfast.top/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.config.js</a></li>
-    <li><b>清单</b>
-      <a href="https://fastly.jsdelivr.net/gh/shawun2026/mumao-source@main/manifest.json">https://fastly.jsdelivr.net/gh/shawun2026/mumao-source@main/manifest.json</a></li>
-  </ul>
-
-  <h2>原始地址</h2>
-  <ul>
-    <li><a href="https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js">raw · index.js</a></li>
-    <li><a href="https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.config.js">raw · index.config.js</a></li>
-    <li><a href="https://shawun2026.github.io/mumao-source/index.js">pages · index.js</a></li>
+    <li><a href="https://fastly.jsdelivr.net/gh/shawun2026/mumao-source@main/index.js">jsDelivr · index.js 13.0 MB</a></li>
+    <li><a href="https://ghfast.top/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js">ghfast · index.js 13.0 MB</a></li>
   </ul>
 
   <h2>校验</h2>
@@ -57,8 +52,8 @@
   </ul>
 
   <p class="warn">
-    jsDelivr 会缓存 12 小时；仓库更新后地址里的文件可能还是旧的，用 md5 对一下，
-    或把 <code>@main</code> 换成 commit hash 强制刷新。镜像站是第三方服务，挂了就换下一个。
+    jsDelivr 不服务 <code>.md5</code>（403），所以入口只给 raw 系镜像。
+    jsDelivr 缓存 12 小时，换了 commit 要等或把 <code>@main</code> 换成 hash。
   </p>
 </main>
 </html>

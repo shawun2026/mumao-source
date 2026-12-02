@@ -2,6 +2,20 @@
 
 `index.js` / `index.config.js` 的 GitHub 静态托管，附 md5 校验清单。
 
+## 主入口：填 index.js.md5，不要填 index.js
+
+新版猫影视 js 源规定入口可以是 `index.js` **或** `index.js.md5`。填 `index.js` 会让 App 把它当配置文本读，13 MB 直接撞体积上限报「接口配置过大，已停止解析」。填 `.md5` 只有 32 字节，App 读到哈希后自己走 spider 通道拉 index.js。
+
+```
+https://ghfast.top/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js.md5
+https://gh-proxy.com/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js.md5
+https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js.md5
+```
+
+返回内容：`9e769b51e103b3329b9ac9226f79a852`
+
+jsDelivr 不服务 `.md5`（403），入口只能用 raw 系镜像。
+
 ## 加速地址（国内直连，全部实测 md5 一致）
 
 | 镜像 | index.js |
@@ -41,7 +55,7 @@ index.config.js  b252c0f59f9d232904723fc5d4a1b528       8363 bytes
 - `index.js` 是 CatPaw 系 App 的 **Node 引擎包**（esbuild 打包，13 MB）。里面有 `messageToDart`、`default.db.json`、`process.env.NODE_PATH`，靠 Dart↔Node 桥启动，默认 `listen 2333`。它自己会生成 `{video:{sites:[]},read:{sites:[]},comic:{...},music:{...},pan:{...},color:[...]}` 形态的配置，站点 `api` 指向 `<base>/<key>/<type>`。
 - `index.config.js` 是它的配置：`customSpiders`（enabled / dir / urls / strict / allowOverride / 两个超时）+ `color`（三套 Material 主题色）。
 
-所以：**这不是一份 TVBox / 影视TV 订阅 JSON。** 静态托管只能给文件下载地址，Node 进程跑不起来，粘进 App 的订阅框不会生效。要真跑，得部署到有 Node 运行时的地方（VPS / Render / Railway / Clash 面板机都行），入口 `node index.js`，端口读 `PORT`。
+所以：**这不是一份 TVBox / 影视TV 订阅 JSON**，它本身就是猫影视系 App 内嵌 Node 运行时里跑的引擎包 —— 模块导出 `start` / `stop` / `registerCatpawLogRoutes` / `_installEmbeddedProfileReadOverlay`，但 `start()` 依赖宿主注入的 `catServerFactory`、`messageToDart`、`catDartServerPort`（Dart↔Node 桥），直接 `node index.js` 只会打印补丁日志后 exit 0，`require('./index.js').start()` 报 `catServerFactory is not defined`。**它跑不出 App，只能由 App 自己加载。** 因此唯一的用法就是上面的 `.md5` 入口。
 
 ## 影视TV（fongmi）订阅配置写法
 
