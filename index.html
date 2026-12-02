@@ -6,44 +6,59 @@
 <style>
   body{margin:0;padding:32px 20px;background:#11140e;color:#e1e4d9;
        font:15px/1.7 -apple-system,"Segoe UI","Noto Sans SC",sans-serif}
-  main{max-width:760px;margin:0 auto}
+  main{max-width:820px;margin:0 auto}
   h1{font-size:20px;margin:0 0 4px}
   p.sub{margin:0 0 28px;color:#8d9286;font-size:13px}
   h2{font-size:14px;color:#aad291;margin:28px 0 8px;font-weight:600}
   a{color:#aad291;word-break:break-all}
   ul{list-style:none;padding:0;margin:0}
   li{padding:10px 12px;margin:6px 0;background:#1a1c18;border:1px solid #2d4f1c;border-radius:8px}
+  li b{display:block;font-size:12px;color:#8d9286;font-weight:500;margin-bottom:2px}
   code{color:#c7c7c0;font-size:13px}
   .warn{margin-top:28px;padding:12px;border-left:2px solid #666014;color:#8d9286;font-size:13px}
 </style>
 <main>
   <h1>沐猫源</h1>
-  <p class="sub">index.js 13.0 MB · index.config.js 8.2 KB · md5 校验一致</p>
+  <p class="sub">index.js 13.0 MB · index.config.js 8.2 KB · md5 已逐个镜像实测一致</p>
 
-  <h2>Raw（推荐给更新器 / 直链拉取）</h2>
+  <h2>加速地址（推荐，国内直连）</h2>
   <ul>
-    <li><a href="https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js">index.js</a></li>
-    <li><a href="https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.config.js">index.config.js</a></li>
-    <li><a href="https://raw.githubusercontent.com/shawun2026/mumao-source/main/manifest.json">manifest.json</a>（版本 + md5 清单）</li>
+    <li><b>jsDelivr · Fastly CDN</b>
+      <a href="https://fastly.jsdelivr.net/gh/shawun2026/mumao-source@main/index.js">https://fastly.jsdelivr.net/gh/shawun2026/mumao-source@main/index.js</a></li>
+    <li><b>jsDelivr · Gcore CDN</b>
+      <a href="https://gcore.jsdelivr.net/gh/shawun2026/mumao-source@main/index.js">https://gcore.jsdelivr.net/gh/shawun2026/mumao-source@main/index.js</a></li>
+    <li><b>ghfast.top</b>
+      <a href="https://ghfast.top/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js">https://ghfast.top/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js</a></li>
+    <li><b>gh-proxy.com</b>
+      <a href="https://gh-proxy.com/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js">https://gh-proxy.com/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js</a></li>
   </ul>
 
-  <h2>Pages（同一批文件的静态地址）</h2>
+  <h2>配置文件的加速地址</h2>
   <ul>
-    <li><a href="https://shawun2026.github.io/mumao-source/index.js">index.js</a></li>
-    <li><a href="https://shawun2026.github.io/mumao-source/index.config.js">index.config.js</a></li>
-    <li><a href="https://shawun2026.github.io/mumao-source/manifest.json">manifest.json</a></li>
+    <li><b>jsDelivr</b>
+      <a href="https://fastly.jsdelivr.net/gh/shawun2026/mumao-source@main/index.config.js">https://fastly.jsdelivr.net/gh/shawun2026/mumao-source@main/index.config.js</a></li>
+    <li><b>ghfast.top</b>
+      <a href="https://ghfast.top/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.config.js">https://ghfast.top/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.config.js</a></li>
+    <li><b>清单</b>
+      <a href="https://fastly.jsdelivr.net/gh/shawun2026/mumao-source@main/manifest.json">https://fastly.jsdelivr.net/gh/shawun2026/mumao-source@main/manifest.json</a></li>
+  </ul>
+
+  <h2>原始地址</h2>
+  <ul>
+    <li><a href="https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js">raw · index.js</a></li>
+    <li><a href="https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.config.js">raw · index.config.js</a></li>
+    <li><a href="https://shawun2026.github.io/mumao-source/index.js">pages · index.js</a></li>
   </ul>
 
   <h2>校验</h2>
   <ul>
-    <li><code>index.js · 9e769b51e103b3329b9ac9226f79a852</code></li>
-    <li><code>index.config.js · b252c0f59f9d232904723fc5d4a1b528</code></li>
+    <li><code>index.js · 9e769b51e103b3329b9ac9226f79a852 · 13010211 B</code></li>
+    <li><code>index.config.js · b252c0f59f9d232904723fc5d4a1b528 · 8363 B</code></li>
   </ul>
 
   <p class="warn">
-    这不是 TVBox / 影视TV 的订阅 JSON。index.js 是 CatPaw 系 App 的 Node 引擎包
-    （Dart↔Node 桥），静态托管只能提供文件下载，不能直接当订阅地址粘进 App。
-    影视TV 的订阅写法见仓库 README。
+    jsDelivr 会缓存 12 小时；仓库更新后地址里的文件可能还是旧的，用 md5 对一下，
+    或把 <code>@main</code> 换成 commit hash 强制刷新。镜像站是第三方服务，挂了就换下一个。
   </p>
 </main>
 </html>

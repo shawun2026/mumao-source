@@ -2,7 +2,24 @@
 
 `index.js` / `index.config.js` 的 GitHub 静态托管，附 md5 校验清单。
 
-## 在线地址
+## 加速地址（国内直连，全部实测 md5 一致）
+
+| 镜像 | index.js |
+|---|---|
+| jsDelivr · Fastly | https://fastly.jsdelivr.net/gh/shawun2026/mumao-source@main/index.js |
+| jsDelivr · Gcore | https://gcore.jsdelivr.net/gh/shawun2026/mumao-source@main/index.js |
+| ghfast.top | https://ghfast.top/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js |
+| gh-proxy.com | https://gh-proxy.com/https://raw.githubusercontent.com/shawun2026/mumao-source/main/index.js |
+
+配置文件把文件名换成 `index.config.js` / `manifest.json` 即可。
+
+实测（2026-12-02，本机电信）：jsDelivr 2.8 s、Pages 2.4 s、ghfast 3.7 s、gh-proxy 3.4 s，13 MB 全量下完且 md5 一致。
+
+已测不通：`ghproxy.net`（超时）、`ghproxy.cc` / `hub.gitmirror.com` / `raw.gitmirror.com` / `github.moeyy.xyz` / `gh.xxooo.cf`（TLS 握手失败）、`gh.llkk.cc`（超时）。
+
+jsDelivr 缓存 12 小时，更新后可能仍是旧文件；把 `@main` 换成 commit hash 可强制取新版。
+
+## 原始地址
 
 | 文件 | Raw |
 |---|---|

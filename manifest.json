@@ -5,5 +5,13 @@
   "files": [
     { "path": "index.js", "md5": "9e769b51e103b3329b9ac9226f79a852", "size": 13010211 },
     { "path": "index.config.js", "md5": "b252c0f59f9d232904723fc5d4a1b528", "size": 8363 }
+  ],
+  "mirrors": [
+    "https://fastly.jsdelivr.net/gh/shawun2026/mumao-source@main/",
+    "https://gcore.jsdelivr.net/gh/shawun2026/mumao-source@main/",
+    "https://ghfast.top/https://raw.githubusercontent.com/shawun2026/mumao-source/main/",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/shawun2026/mumao-source/main/",
+    "https://shawun2026.github.io/mumao-source/",
+    "https://raw.githubusercontent.com/shawun2026/mumao-source/main/"
   ]
 }
